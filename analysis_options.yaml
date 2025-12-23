@@ -1,0 +1,7 @@
+include: package:flutter_lints/flutter.yaml
+
+linter:
+  rules:
+    # 作为学习项目，这里保持默认规则，重点在于生命周期理解。
+    # 如需更严格的规则，可在此基础上逐条开启。
+    avoid_print: true
